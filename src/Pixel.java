@@ -1,9 +1,17 @@
+/*
+ * Program Name: ARGB Image Editor
+ * Programmer: Advik Sristy
+ * Date: December 29, 2026
+ * Description: Creates Pixel objects and stores and validates individual ARGB values.
+ * Honor Pledge: AI was not used to write this code. I wrote this code myself, learning from AI permitted for educational purposes like Java Gem
+ */
 public class Pixel{
     private int alpha;
     private int red;
     private int green;
     private int blue;
 
+    //creates pixel object with ARGB values. It calls setters to ensure values are within 0-255 range
     public Pixel(int alpha, int red, int green, int blue){
         setAlpha(alpha);
         setRed(red);
@@ -11,7 +19,7 @@ public class Pixel{
         setBlue(blue);
     }
 
-    //sets values, useful for ImageEditor class methods
+    //sets ARGB int values, useful for filter class methods to change pixel object values based on functions. Values are capped at 0-255 range because each ARGB value's component is represented by 8 bits, which can only represent values from 0-255.
 
     public void setAlpha(int alpha){
         if (alpha < 0){
